@@ -7,7 +7,7 @@
 - 🧰 Skilled in React, Node.js, Express, FastAPI, Python, Java, SQL, MongoDb, Docker  
 - 🛠️ Focused on continuous software development, staying on top of emerging tech trends in AI, and building intelligent AI‑powered agents.  
 - 📚 MSc in Information Technology | MSU Baroda  
-- 🔗 Portfolio: [nirmalwebsite.netlify.app](https://nirmalwebsite.netlify.app)
+- 🔗 Portfolio: [nirmalwebsite.netlify.app](https://nirmal-bajaj-portfolio.netlify.app)
 
 📬 Reach me: [LinkedIn](https://www.linkedin.com/in/nirmal-bajaj/) | [Email](mailto:nirmalbajaj99@gmail.com)
 
